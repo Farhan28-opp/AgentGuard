@@ -1,0 +1,18 @@
+[Unit]
+Description=AgentGuard merchant authorization
+After=network-online.target
+[Service]
+User=agentguard
+WorkingDirectory=/opt/agentguard
+EnvironmentFile=/etc/agentguard/guard.env
+Environment=HOST=127.0.0.1 PORT=9300
+ExecStart=/opt/agentguard/.venv/bin/python -m app.serve
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+UMask=0077
+Restart=on-failure
+RestartSec=5
+[Install]
+WantedBy=multi-user.target

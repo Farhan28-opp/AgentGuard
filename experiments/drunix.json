@@ -1,0 +1,90 @@
+{
+  "network": "local Drunix 8090e0c",
+  "rail": "simulation",
+  "merchants": {
+    "grove": {
+      "id": "7c34effaead2471fbb095771d37b1869",
+      "state": "paid",
+      "ledger_ref": "563ec0be50734460848a648320dfbb00441bb7a26b9cae2e6a5ac1c0f853ddae",
+      "provider_id": "capture-7c34effaead2471fbb095771d37b1869",
+      "authorization_ms": 2185.124,
+      "amount_minor": 9500,
+      "currency": "INR",
+      "ledger_status": "COMMITTED",
+      "receipt_verified": true
+    },
+    "bay": {
+      "id": "1bf393eea3e94f159e29096f24efe0be",
+      "state": "paid",
+      "ledger_ref": "e510b0315b6597bf1f7a7039fcca5a9d65c1e565796af01c1ab1bfbe5c8afeac",
+      "provider_id": "capture-1bf393eea3e94f159e29096f24efe0be",
+      "authorization_ms": 2130.887,
+      "amount_minor": 8500,
+      "currency": "INR",
+      "ledger_status": "COMMITTED",
+      "receipt_verified": true
+    }
+  },
+  "journal": [
+    {
+      "function": "RegisterMandate",
+      "tx_id": "cb46feb8b5b3bd4a053c0d6d1e983437e795dac4e411b006b4bb308b7d05460a",
+      "outcome": "VALID",
+      "latency_ms": 2162
+    },
+    {
+      "function": "RegisterRootCapability",
+      "tx_id": "aced1dee48a2168847063d51455432701ea2573ac300c014d874857cecd480c5",
+      "outcome": "VALID",
+      "latency_ms": 2088
+    },
+    {
+      "function": "Reserve",
+      "tx_id": "6ea272221f65f8abd9421c11e8002a71ded507e91edc37e97e6245706750d99f",
+      "outcome": "VALID",
+      "latency_ms": 2084
+    },
+    {
+      "function": "Commit",
+      "tx_id": "563ec0be50734460848a648320dfbb00441bb7a26b9cae2e6a5ac1c0f853ddae",
+      "outcome": "VALID",
+      "latency_ms": 2075
+    },
+    {
+      "function": "RegisterMandate",
+      "tx_id": "5330eedcb54c06ca885b7b1c79257f5502212079be6fd407cea52bcf016b51a5",
+      "outcome": "VALID",
+      "latency_ms": 2065
+    },
+    {
+      "function": "RegisterRootCapability",
+      "tx_id": "98d207f27f53ef75d7dc91547ca2502b9f41d0ce6bd23182972871de01078432",
+      "outcome": "VALID",
+      "latency_ms": 2058
+    },
+    {
+      "function": "Reserve",
+      "tx_id": "c270206631132959f8718c71e66aa5a31f52180c1979be6de36bdcaf2a6af7ca",
+      "outcome": "VALID",
+      "latency_ms": 2077
+    },
+    {
+      "function": "Commit",
+      "tx_id": "e510b0315b6597bf1f7a7039fcca5a9d65c1e565796af01c1ab1bfbe5c8afeac",
+      "outcome": "VALID",
+      "latency_ms": 2014
+    }
+  ],
+  "checks": {
+    "rail": "simulation",
+    "ledger": "Drunix",
+    "shipping_over_limit": "denied",
+    "changed_cart": "denied",
+    "simultaneous_requests": 4,
+    "reserved": 1,
+    "before_revocation": "RESERVED",
+    "after_revocation": "RELEASED",
+    "settlement_after_revoke": "denied",
+    "revoke_and_release_ms": 4380.903
+  }
+}

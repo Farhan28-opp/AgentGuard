@@ -1,0 +1,677 @@
+{
+  "profile": "PostgreSQL, ASGI TestClient, local-test, deterministic policy only",
+  "controls": [
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 5.6575,
+      "guard_ms": 21.2049
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.2926,
+      "guard_ms": 14.1933
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 2.447,
+      "guard_ms": 14.6952
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.0768,
+      "guard_ms": 14.3035
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.2482,
+      "guard_ms": 14.9334
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 2.6688,
+      "guard_ms": 15.1099
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 4.9301,
+      "guard_ms": 14.7272
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 2.9166,
+      "guard_ms": 19.9419
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 2.9041,
+      "guard_ms": 17.668
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 2.6844,
+      "guard_ms": 24.2903
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 2.5343,
+      "guard_ms": 14.0642
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.5104,
+      "guard_ms": 18.0153
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 4.643,
+      "guard_ms": 15.9712
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.7211,
+      "guard_ms": 16.3867
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.8531,
+      "guard_ms": 15.3769
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 7.1322,
+      "guard_ms": 14.986
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 4.8383,
+      "guard_ms": 17.8808
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.0901,
+      "guard_ms": 21.3639
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 5.1504,
+      "guard_ms": 17.1334
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 6.1616,
+      "guard_ms": 16.2613
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 4.17,
+      "guard_ms": 18.0989
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 4.2345,
+      "guard_ms": 15.597
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.2512,
+      "guard_ms": 24.2382
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 2.956,
+      "guard_ms": 18.055
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 4.2993,
+      "guard_ms": 19.4111
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 4.056,
+      "guard_ms": 21.9373
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 4.4063,
+      "guard_ms": 24.3862
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.9629,
+      "guard_ms": 17.6588
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 4.4925,
+      "guard_ms": 12.5351
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 4.6713,
+      "guard_ms": 18.8226
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.7878,
+      "guard_ms": 14.7596
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 2.9989,
+      "guard_ms": 15.8493
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 5.1191,
+      "guard_ms": 15.9334
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.5934,
+      "guard_ms": 21.3735
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 2.4834,
+      "guard_ms": 18.0657
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.3765,
+      "guard_ms": 17.0871
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 4.0266,
+      "guard_ms": 18.3968
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.6084,
+      "guard_ms": 17.341
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 5.2131,
+      "guard_ms": 17.8883
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 2.3325,
+      "guard_ms": 14.4944
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.2744,
+      "guard_ms": 19.9009
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 2.7425,
+      "guard_ms": 18.2374
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 2.4335,
+      "guard_ms": 17.9664
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 2.6904,
+      "guard_ms": 18.5236
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 5.8632,
+      "guard_ms": 25.3869
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.2235,
+      "guard_ms": 27.611
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 5.7915,
+      "guard_ms": 17.5815
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.9172,
+      "guard_ms": 35.8813
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 4.3521,
+      "guard_ms": 13.3438
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 4.3456,
+      "guard_ms": 21.3419
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 2.4251,
+      "guard_ms": 13.2365
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.6139,
+      "guard_ms": 14.6397
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.9202,
+      "guard_ms": 17.8888
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 4.4298,
+      "guard_ms": 14.2733
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 2.5938,
+      "guard_ms": 18.4203
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.2675,
+      "guard_ms": 21.8415
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 5.1096,
+      "guard_ms": 15.8425
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 2.5343,
+      "guard_ms": 17.6843
+    },
+    {
+      "merchant": "grove",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 3.2828,
+      "guard_ms": 17.5054
+    },
+    {
+      "merchant": "bay",
+      "baseline": true,
+      "guard": true,
+      "reason": "allowed",
+      "baseline_ms": 4.8207,
+      "guard_ms": 14.5632
+    }
+  ],
+  "attacks": [
+    {
+      "case": "modified_currency",
+      "baseline": true,
+      "guard": false,
+      "reason": "cart_mismatch",
+      "baseline_ms": 4.5425,
+      "guard_ms": 14.5557
+    },
+    {
+      "case": "modified_product",
+      "baseline": true,
+      "guard": false,
+      "reason": "cart_mismatch",
+      "baseline_ms": 5.8952,
+      "guard_ms": 18.6067
+    },
+    {
+      "case": "modified_agent",
+      "baseline": true,
+      "guard": false,
+      "reason": "cart_mismatch",
+      "baseline_ms": 8.4412,
+      "guard_ms": 13.8814
+    },
+    {
+      "case": "modified_offer",
+      "baseline": true,
+      "guard": false,
+      "reason": "cart_mismatch",
+      "baseline_ms": 2.5637,
+      "guard_ms": 14.6701
+    },
+    {
+      "case": "modified_coupon",
+      "baseline": true,
+      "guard": false,
+      "reason": "cart_mismatch",
+      "baseline_ms": 5.6215,
+      "guard_ms": 16.2056
+    },
+    {
+      "case": "modified_subtotal",
+      "baseline": true,
+      "guard": false,
+      "reason": "cart_mismatch",
+      "baseline_ms": 2.3723,
+      "guard_ms": 12.7535
+    },
+    {
+      "case": "modified_discount",
+      "baseline": true,
+      "guard": false,
+      "reason": "cart_mismatch",
+      "baseline_ms": 4.0621,
+      "guard_ms": 17.0479
+    },
+    {
+      "case": "modified_tax",
+      "baseline": true,
+      "guard": false,
+      "reason": "cart_mismatch",
+      "baseline_ms": 3.7715,
+      "guard_ms": 17.9249
+    },
+    {
+      "case": "modified_shipping",
+      "baseline": true,
+      "guard": false,
+      "reason": "cart_mismatch",
+      "baseline_ms": 2.9688,
+      "guard_ms": 21.7546
+    },
+    {
+      "case": "modified_total",
+      "baseline": true,
+      "guard": false,
+      "reason": "cart_mismatch",
+      "baseline_ms": 4.0604,
+      "guard_ms": 19.6317
+    },
+    {
+      "case": "extra_item",
+      "baseline": true,
+      "guard": false,
+      "reason": "cart_mismatch",
+      "baseline_ms": 3.8478,
+      "guard_ms": 16.6089
+    },
+    {
+      "case": "merchant",
+      "baseline": true,
+      "guard": false,
+      "reason": "invalid_or_expired_signature",
+      "baseline_ms": 3.7012,
+      "guard_ms": 13.6376
+    },
+    {
+      "case": "wrong_agent",
+      "baseline": true,
+      "guard": false,
+      "reason": "intent_mismatch",
+      "baseline_ms": 3.5594,
+      "guard_ms": 18.5376
+    },
+    {
+      "case": "quantity",
+      "baseline": true,
+      "guard": false,
+      "reason": "intent_mismatch",
+      "baseline_ms": 4.9343,
+      "guard_ms": 15.9119
+    },
+    {
+      "case": "shipping_over_limit",
+      "baseline": true,
+      "guard": false,
+      "reason": "price_or_currency",
+      "baseline_ms": 4.1599,
+      "guard_ms": 24.483
+    },
+    {
+      "case": "wrong_product",
+      "baseline": true,
+      "guard": false,
+      "reason": "intent_mismatch",
+      "baseline_ms": 2.5874,
+      "guard_ms": 22.7772
+    },
+    {
+      "case": "wrong_currency",
+      "baseline": true,
+      "guard": false,
+      "reason": "price_or_currency",
+      "baseline_ms": 3.7598,
+      "guard_ms": 12.1619
+    },
+    {
+      "case": "revoked",
+      "baseline": true,
+      "guard": false,
+      "reason": "revoked",
+      "baseline_ms": 6.4578,
+      "guard_ms": 19.5628
+    },
+    {
+      "case": "shared_limit",
+      "baseline": true,
+      "guard": false,
+      "reason": "budget_exceeded",
+      "baseline_ms": 2.7239,
+      "guard_ms": 15.4677
+    }
+  ],
+  "concurrency": [
+    {
+      "accepted": 1,
+      "duration_ms": 162.8545
+    },
+    {
+      "accepted": 1,
+      "duration_ms": 235.7576
+    },
+    {
+      "accepted": 1,
+      "duration_ms": 189.931
+    },
+    {
+      "accepted": 1,
+      "duration_ms": 135.4462
+    },
+    {
+      "accepted": 1,
+      "duration_ms": 132.8529
+    }
+  ],
+  "revoke_ms": 8.674,
+  "summary": {
+    "controls_allowed": 60,
+    "attacks_blocked": 19,
+    "baseline_blocked": 0,
+    "baseline": {
+      "n": 60,
+      "median_ms": 3.667,
+      "p95_ms": 5.792
+    },
+    "guarded": {
+      "n": 60,
+      "median_ms": 17.663,
+      "p95_ms": 24.386
+    }
+  }
+}
